@@ -1,0 +1,59 @@
+{
+  "processModel": {
+    "name": "経費承認プロセス",
+    "discoveredFrom": "event_log_2024_q3",
+    "activities": [
+      { "id": "A1", "name": "申請作成", "type": "start" },
+      { "id": "A2", "name": "上長確認", "type": "task" },
+      { "id": "A3", "name": "部長承認", "type": "task" },
+      { "id": "A4", "name": "経理確認", "type": "task" },
+      { "id": "A5", "name": "支払処理", "type": "task" },
+      { "id": "A6", "name": "完了", "type": "end" }
+    ],
+    "transitions": [
+      { "from": "A1", "to": "A2", "frequency": 2847, "avgDuration": "PT2H" },
+      { "from": "A2", "to": "A3", "frequency": 2654, "avgDuration": "PT4H" },
+      {
+        "from": "A2",
+        "to": "A1",
+        "frequency": 193,
+        "avgDuration": "PT1H",
+        "label": "差戻し"
+      },
+      { "from": "A3", "to": "A4", "frequency": 2521, "avgDuration": "PT76H" },
+      {
+        "from": "A3",
+        "to": "A2",
+        "frequency": 133,
+        "avgDuration": "PT2H",
+        "label": "差戻し"
+      },
+      { "from": "A4", "to": "A5", "frequency": 2398, "avgDuration": "PT6H" },
+      {
+        "from": "A4",
+        "to": "A2",
+        "frequency": 123,
+        "avgDuration": "PT3H",
+        "label": "差戻し"
+      },
+      { "from": "A5", "to": "A6", "frequency": 2398, "avgDuration": "PT24H" }
+    ],
+    "variants": [
+      {
+        "path": ["A1", "A2", "A3", "A4", "A5", "A6"],
+        "frequency": 2124,
+        "percentage": 74.6
+      },
+      {
+        "path": ["A1", "A2", "A1", "A2", "A3", "A4", "A5", "A6"],
+        "frequency": 421,
+        "percentage": 14.8
+      },
+      {
+        "path": ["A1", "A2", "A3", "A4", "A2", "A3", "A4", "A5", "A6"],
+        "frequency": 189,
+        "percentage": 6.6
+      }
+    ]
+  }
+}

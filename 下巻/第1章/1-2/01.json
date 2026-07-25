@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": "request-12345",
+  "method": "tools/call",
+  "params": {
+    "name": "send_email",
+    "arguments": {
+      "to": "user@example.com",
+      "subject": "会議のお知らせ",
+      "body": "明日の会議についてご連絡します。"
+    }
+  }
+}

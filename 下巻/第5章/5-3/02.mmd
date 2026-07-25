@@ -1,0 +1,17 @@
+classDiagram
+    class UserService {
+        -userRepository: UserRepository
+        +createUser(data: CreateUserDto): User
+        +findById(id: string): User
+        +updateUser(id: string, data: UpdateUserDto): User
+    }
+
+    class OrderService {
+        -orderRepository: OrderRepository
+        -userService: UserService
+        +createOrder(userId: string, items: OrderItem[]): Order
+        +getOrderHistory(userId: string): Order[]
+    }
+
+    UserService <-- OrderService
+

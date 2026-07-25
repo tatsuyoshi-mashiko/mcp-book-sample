@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "git": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-v",
+        "/path/to/your/repos:/repos",
+        "mcp/git"
+      ]
+    }
+  }
+}

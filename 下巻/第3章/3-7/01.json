@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "salesforce": {
+      "command": "npx",
+      "args": ["-y", "mcp-salesforce-server"],
+      "env": {
+        "SF_LOGIN_URL": "https://login.salesforce.com",
+        "SF_USERNAME": "your-username@company.com",
+        "SF_PASSWORD": "your-password",
+        "SF_SECURITY_TOKEN": "your-security-token"
+      }
+    }
+  }
+}

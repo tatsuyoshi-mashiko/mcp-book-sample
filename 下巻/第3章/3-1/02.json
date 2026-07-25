@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gdrive": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-gdrive"],
+      "env": {
+        "GDRIVE_CLIENT_ID": "your-client-id.apps.googleusercontent.com",
+        "GDRIVE_CLIENT_SECRET": "your-client-secret"
+      }
+    }
+  }
+}

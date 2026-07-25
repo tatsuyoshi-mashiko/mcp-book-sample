@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "server-name": {
+      "command": "実行コマンド",
+      "args": ["引数1", "引数2"],
+      "env": {
+        "ENV_VAR": "value"
+      }
+    }
+  }
+}

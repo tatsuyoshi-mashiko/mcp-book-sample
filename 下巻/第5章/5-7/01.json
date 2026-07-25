@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aws-mcp-server": {
+      "command": "aws",
+      "args": ["mcp", "start"],
+      "env": {
+        "AWS_PROFILE": "your-profile",
+        "AWS_REGION": "us-east-1"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "s3": {
+      "command": "npx",
+      "args": ["-y", "mcp-server-s3"],
+      "env": {
+        "AWS_ACCESS_KEY_ID": "AKIAIOSFODNN7EXAMPLE",
+        "AWS_SECRET_ACCESS_KEY": "your-secret-key",
+        "AWS_REGION": "ap-northeast-1"
+      }
+    }
+  }
+}

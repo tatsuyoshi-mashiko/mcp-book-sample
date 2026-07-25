@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "utility-server": {
+      "command": "node",
+      "args": ["/path/to/utility-server/dist/index.js"]
+    }
+  }
+}

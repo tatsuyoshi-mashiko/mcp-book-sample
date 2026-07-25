@@ -1,0 +1,17 @@
+name: Spec Validation
+on:
+  pull_request:
+    paths: ["src/**", "specs/**"]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: npm ci
+      - name: Validate API specs
+        run: npx @openapitools/openapi-generator-cli validate -i specs/api/openapi.yaml
+      - name: Check spec-code consistency
+        run: npm run check:spec-consistency
